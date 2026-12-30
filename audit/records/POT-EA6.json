@@ -1,0 +1,141 @@
+{
+  "record_id": "POT-EA6",
+  "scope": "Qwen2-1.5B CPU, four lanes; same-host arms, two short prompts. Historical speed comparisons not controlled. R9 remains lossy; extra materialized data may alter disk footprint.",
+  "data": {
+    "arms": [
+      {
+        "cap_mib": 768,
+        "arm": "raw",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.3688139638491843,
+        "request_wall_tps": 0.2998895005943956,
+        "peak_rss_mib": 180.0859375
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "prism_reference",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.5352038704681357,
+        "request_wall_tps": 0.3282082580637087,
+        "peak_rss_mib": 3045.61328125
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.6555783123359693,
+        "request_wall_tps": 0.4330435363362182,
+        "peak_rss_mib": 1875.29296875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.05440575219550355,
+        "request_wall_tps": 0.039725652521384144,
+        "peak_rss_mib": 577.71875
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 2.6543861288906454,
+        "request_wall_tps": 0.8957326667310979,
+        "peak_rss_mib": 3125.296875
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 1.0887318656101996,
+        "request_wall_tps": 0.19823584019964238,
+        "peak_rss_mib": 5996.5859375
+      },
+      {
+        "cap_mib": 768,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.38606932900289215,
+        "request_wall_tps": 0.28948950651623434,
+        "peak_rss_mib": 592.97265625
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.06290631893493516,
+        "request_wall_tps": 0.046177590735295586,
+        "peak_rss_mib": 950.6328125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 1.433137409990006,
+        "request_wall_tps": 0.6607157129581501,
+        "peak_rss_mib": 3125.73828125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.5267373652487136,
+        "request_wall_tps": 0.15135569620461914,
+        "peak_rss_mib": 3052.94921875
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "potato",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.6773198928841238,
+        "request_wall_tps": 0.4601777290767928,
+        "peak_rss_mib": 1875.25
+      },
+      {
+        "cap_mib": 768,
+        "arm": "prism",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.056492392896611635,
+        "request_wall_tps": 0.04073972587039669,
+        "peak_rss_mib": 577.71484375
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "potato_old",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.5266245827270241,
+        "request_wall_tps": 0.4622761553837963,
+        "peak_rss_mib": 3517.234375
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "prism_old",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 1.181229801146543,
+        "request_wall_tps": 0.6378515771732122,
+        "peak_rss_mib": 6002.73046875
+      }
+    ],
+    "gates": {
+      "potato_2g_recovery": true,
+      "low_r9_improved": false,
+      "potato_high_ram_improved": true,
+      "prism_high_ram_improved": false,
+      "all_candidate_runs_exact": true
+    }
+  }
+}

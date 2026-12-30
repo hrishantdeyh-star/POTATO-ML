@@ -1,0 +1,115 @@
+{
+  "record_id": "POT-EA4",
+  "scope": "AMD EPYC 7B12, four logical CPUs, 31.35 GiB host; frozen lossy R9 control. Two prompts, short warm decode; one-thread logit equality failed.",
+  "data": {
+    "reference_decode_tps": 1.1285350841856976,
+    "modes": {
+      "adaptive_fixed": {
+        "trials": [
+          {
+            "label": "cold",
+            "threads": 4,
+            "decode_tps": 0.21855579296495412,
+            "exact": true,
+            "sampled_peak_rss_bytes": 3153190912,
+            "logit_comparisons": 10,
+            "logit_matches": 10,
+            "token_matches": 10
+          },
+          {
+            "label": "warm_1",
+            "threads": 4,
+            "decode_tps": 0.8891550019159055,
+            "exact": true,
+            "sampled_peak_rss_bytes": 3153190912,
+            "logit_comparisons": 10,
+            "logit_matches": 10,
+            "token_matches": 10
+          },
+          {
+            "label": "warm_2",
+            "threads": 4,
+            "decode_tps": 0.8993646216486801,
+            "exact": true,
+            "sampled_peak_rss_bytes": 3153190912,
+            "logit_comparisons": 10,
+            "logit_matches": 10,
+            "token_matches": 10
+          },
+          {
+            "label": "one_thread_1",
+            "threads": 1,
+            "decode_tps": 0.8948507929232906,
+            "exact": false,
+            "sampled_peak_rss_bytes": 3153190912,
+            "logit_comparisons": 10,
+            "logit_matches": 0,
+            "token_matches": 10
+          },
+          {
+            "label": "one_thread_2",
+            "threads": 1,
+            "decode_tps": 0.9129325776177304,
+            "exact": false,
+            "sampled_peak_rss_bytes": 3153776640,
+            "logit_comparisons": 10,
+            "logit_matches": 0,
+            "token_matches": 10
+          }
+        ],
+        "warm_median_tps": 0.8942598117822929,
+        "one_thread_exact": false,
+        "long_context_exact": true,
+        "retrieval_logit_equal": true
+      },
+      "fp32_resident": {
+        "trials": [
+          {
+            "label": "warm_1",
+            "threads": 4,
+            "decode_tps": 1.931364157363199,
+            "exact": true,
+            "sampled_peak_rss_bytes": 6239199232,
+            "logit_comparisons": 10,
+            "logit_matches": 10,
+            "token_matches": 10
+          },
+          {
+            "label": "warm_2",
+            "threads": 4,
+            "decode_tps": 1.8960798890297914,
+            "exact": true,
+            "sampled_peak_rss_bytes": 6239232000,
+            "logit_comparisons": 10,
+            "logit_matches": 10,
+            "token_matches": 10
+          },
+          {
+            "label": "one_thread_1",
+            "threads": 1,
+            "decode_tps": 1.9257104464515857,
+            "exact": false,
+            "sampled_peak_rss_bytes": 6239383552,
+            "logit_comparisons": 10,
+            "logit_matches": 0,
+            "token_matches": 10
+          },
+          {
+            "label": "one_thread_2",
+            "threads": 1,
+            "decode_tps": 1.9344844270768866,
+            "exact": false,
+            "sampled_peak_rss_bytes": 6239399936,
+            "logit_comparisons": 10,
+            "logit_matches": 0,
+            "token_matches": 10
+          }
+        ],
+        "warm_median_tps": 1.9137220231964953,
+        "one_thread_exact": false,
+        "long_context_exact": true,
+        "retrieval_logit_equal": true
+      }
+    }
+  }
+}

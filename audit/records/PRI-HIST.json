@@ -1,0 +1,62 @@
+{
+  "record_id": "PRI-HIST",
+  "scope": "Historical locally recovered records; K/V local NMSE and whole-model serialized storage are not capability/VRAM evidence. CP07 projection error probe only.",
+  "data": {
+    "kv_local_14x": {
+      "incumbent_mean_nmse": 0.22481470458830397,
+      "repair_mean_nmse": 0.15885522834335764,
+      "paired_bootstrap_interval": [
+        -0.07224088288998852,
+        -0.06006181106436998
+      ],
+      "local_gate_pass": true
+    },
+    "whole_model_storage": {
+      "baseline_bytes": 15231233024,
+      "archive_bytes": 1071221162,
+      "ratio": 14.21856995017057,
+      "tensors": 339,
+      "verified": 339,
+      "runtime_vram_verified": false,
+      "quality_verified": false
+    },
+    "cp07": {
+      "group": {
+        "clean_probe": {
+          "baseline_mean_nmse": 0.1774579505757268,
+          "selected_mean_nmse": 0.16452821681741625,
+          "relative_mean_reduction_pct": 7.28608310665294,
+          "improved": 22,
+          "same": 3,
+          "regressed": 4
+        },
+        "dirty_probe": {
+          "baseline_mean_nmse": 0.1541305730111319,
+          "selected_mean_nmse": 0.1434058952064992,
+          "relative_mean_reduction_pct": 6.958176820544293,
+          "improved": 20,
+          "same": 3,
+          "regressed": 6
+        }
+      },
+      "vector": {
+        "clean_probe": {
+          "baseline_mean_nmse": 0.1774579505757268,
+          "selected_mean_nmse": 0.14111820214973955,
+          "relative_mean_reduction_pct": 20.477948893295682,
+          "improved": 27,
+          "same": 2,
+          "regressed": 0
+        },
+        "dirty_probe": {
+          "baseline_mean_nmse": 0.1541305730111319,
+          "selected_mean_nmse": 0.12273767870521687,
+          "relative_mean_reduction_pct": 20.367726981491018,
+          "improved": 26,
+          "same": 2,
+          "regressed": 1
+        }
+      }
+    }
+  }
+}

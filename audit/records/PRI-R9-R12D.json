@@ -1,0 +1,170 @@
+{
+  "record_id": "PRI-R9-R12D",
+  "scope": "Frozen 112 item custom MC panel and 16 WikiText documents per model; same tokenizer and dense reconstructed comparison. GGUF archive bytes include prior serialized package; native file size listed separately. R9 lossy.",
+  "data": [
+    {
+      "model": "Qwen2-1.5B",
+      "original_parameter_bytes": 3087428608,
+      "budget_bytes": 771857152,
+      "rows": [
+        {
+          "method": "original",
+          "bytes": 3087428608,
+          "ratio": 1.0,
+          "correct": 73,
+          "n": 112,
+          "original_correct_retained": 73,
+          "lost": 0,
+          "gained": 0,
+          "relative_score": 1.0,
+          "perplexity_ratio": 1.0,
+          "worse_language_docs": 0,
+          "domains": {
+            "arc": 17,
+            "code": 5,
+            "hellaswag": 23,
+            "math": 12,
+            "retrieval": 16
+          }
+        },
+        {
+          "method": "R9",
+          "bytes": 765254198,
+          "ratio": 4.034513781262524,
+          "correct": 72,
+          "n": 112,
+          "original_correct_retained": 69,
+          "lost": 4,
+          "gained": 3,
+          "relative_score": 0.9863013698630136,
+          "perplexity_ratio": 1.126323720846799,
+          "worse_language_docs": 16,
+          "domains": {
+            "arc": 16,
+            "code": 5,
+            "hellaswag": 24,
+            "math": 12,
+            "retrieval": 15
+          }
+        },
+        {
+          "method": "Q3_K_S",
+          "bytes": 757412604,
+          "ratio": 4.076283642092653,
+          "correct": 69,
+          "n": 112,
+          "original_correct_retained": 65,
+          "lost": 8,
+          "gained": 4,
+          "relative_score": 0.9452054794520548,
+          "perplexity_ratio": 1.2007422204486333,
+          "worse_language_docs": 15,
+          "domains": {
+            "arc": 17,
+            "code": 5,
+            "hellaswag": 21,
+            "math": 10,
+            "retrieval": 16
+          },
+          "mcnemar_p_vs_r9": 0.60723876953125,
+          "native_gguf_bytes": 760948512
+        },
+        {
+          "method": "Q2_K",
+          "bytes": 663622353,
+          "ratio": 4.652387904118715,
+          "correct": 62,
+          "n": 112,
+          "original_correct_retained": 55,
+          "lost": 18,
+          "gained": 7,
+          "relative_score": 0.8493150684931506,
+          "perplexity_ratio": 1.6402768192027755,
+          "worse_language_docs": 16,
+          "domains": {
+            "arc": 16,
+            "code": 5,
+            "hellaswag": 22,
+            "math": 7,
+            "retrieval": 12
+          },
+          "mcnemar_p_vs_r9": 0.08715855330228806,
+          "native_gguf_bytes": 676308768
+        }
+      ],
+      "lossless_to_prior_quantized_payload": true,
+      "repack_saved_bytes": 6597434
+    },
+    {
+      "model": "SmolLM2-135M",
+      "original_parameter_bytes": 269030016,
+      "budget_bytes": 67257504,
+      "rows": [
+        {
+          "method": "original",
+          "bytes": 269030016,
+          "ratio": 1.0,
+          "correct": 42,
+          "n": 112,
+          "original_correct_retained": 42,
+          "lost": 0,
+          "gained": 0,
+          "relative_score": 1.0,
+          "perplexity_ratio": 1.0,
+          "worse_language_docs": 0,
+          "domains": {
+            "arc": 10,
+            "code": 4,
+            "hellaswag": 17,
+            "math": 6,
+            "retrieval": 5
+          }
+        },
+        {
+          "method": "R9",
+          "bytes": 66814075,
+          "ratio": 4.026547041173585,
+          "correct": 36,
+          "n": 112,
+          "original_correct_retained": 28,
+          "lost": 14,
+          "gained": 8,
+          "relative_score": 0.8571428571428571,
+          "perplexity_ratio": 1.7841887402764216,
+          "worse_language_docs": 16,
+          "domains": {
+            "arc": 9,
+            "code": 5,
+            "hellaswag": 15,
+            "math": 6,
+            "retrieval": 1
+          }
+        },
+        {
+          "method": "Q4_0",
+          "bytes": 86537577,
+          "ratio": 3.1088230723168966,
+          "correct": 45,
+          "n": 112,
+          "original_correct_retained": 35,
+          "lost": 7,
+          "gained": 10,
+          "relative_score": 1.0714285714285714,
+          "perplexity_ratio": 1.2439723001938554,
+          "worse_language_docs": 16,
+          "domains": {
+            "arc": 12,
+            "code": 3,
+            "hellaswag": 17,
+            "math": 6,
+            "retrieval": 7
+          },
+          "mcnemar_p_vs_r9": 0.0783538818359375,
+          "native_gguf_bytes": 91731616
+        }
+      ],
+      "lossless_to_prior_quantized_payload": true,
+      "repack_saved_bytes": 316703
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "record_id": "PEX-EA5",
+  "scope": "Qwen2-1.5B BF16; framed tensor bytes exclude deployment headers/tokenizer/index. Direct byte equality reported across original tensor tiles; no new model execution.",
+  "data": {
+    "codec": {
+      "pex4": {
+        "raw_bytes": 3087428608,
+        "framed_bytes": 2315950889,
+        "blocks": 645,
+        "encode_seconds": 37.283756841003196,
+        "decode_seconds": 2.9192819789977875,
+        "ratio": 1.3331148871352427,
+        "encode_MBps": 82.80894602886607,
+        "decode_MBps": 1057.5986253509977
+      },
+      "zstd": {
+        "raw_bytes": 3087428608,
+        "framed_bytes": 2408258533,
+        "blocks": 645,
+        "encode_seconds": 10.223089281008015,
+        "decode_seconds": 5.573898657001337,
+        "ratio": 1.2820170947983516,
+        "encode_MBps": 302.00544308418426,
+        "decode_MBps": 553.9082782070144
+      },
+      "zipnn": {
+        "complete": false,
+        "reason": "No completed comparison"
+      }
+    },
+    "bitproof": {
+      "tensor_count": 338,
+      "raw_tensor_bytes": 3087428608,
+      "matched_bits": 24699428864,
+      "mismatched_bits": 0,
+      "source_weight_file_bytes": 3087467144,
+      "actual_source_free_pack_bytes": 2444539070
+    },
+    "complete_pack_ratio": 1.2630058491967568
+  }
+}

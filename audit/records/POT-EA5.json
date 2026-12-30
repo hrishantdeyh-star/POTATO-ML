@@ -1,0 +1,407 @@
+{
+  "record_id": "POT-EA5",
+  "scope": "Same-host CPU Qwen2-1.5B; process-tree sampled RSS; separate caps, two repetitions except one reference. Completed plan includes failures.",
+  "data": {
+    "arms": [
+      {
+        "cap_mib": 8192,
+        "arm": "prism_reference",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.543597602774749,
+        "request_wall_tps": 0.3470811087086651,
+        "peak_rss_mib": 3046.08203125
+      },
+      {
+        "cap_mib": 768,
+        "arm": "raw",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.3281518818163238,
+        "request_wall_tps": 0.22302042083271878,
+        "peak_rss_mib": 180.2265625
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.4650083207644437,
+        "request_wall_tps": 0.42764341462596,
+        "peak_rss_mib": 3517.41015625
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.9435913734623791,
+        "request_wall_tps": 0.5713999721089844,
+        "peak_rss_mib": 5995.19140625
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.5789587569397527,
+        "request_wall_tps": 0.5034331041336583,
+        "peak_rss_mib": 3517.16015625
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.29945065433468904,
+        "request_wall_tps": 0.08100087338510496,
+        "peak_rss_mib": 3057.265625
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "llama_bf16",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 4.184520621317622,
+        "request_wall_tps": 3.5424372535598576,
+        "peak_rss_mib": 3067.2578125
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "llama_q4",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 12.855515257086202,
+        "request_wall_tps": 8.463840427560768,
+        "peak_rss_mib": 1648.7109375
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "hf_bf16",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 3.6643946363354756,
+        "request_wall_tps": 2.1532912507571202,
+        "peak_rss_mib": 3447.640625
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "llama_bf16",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 4.666453565287185,
+        "request_wall_tps": 4.059425081024474,
+        "peak_rss_mib": 3067.8203125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "llama_q4",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 12.909243179482049,
+        "request_wall_tps": 8.438483945686922,
+        "peak_rss_mib": 1648.55078125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "hf_bf16",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 3.7821472714021813,
+        "request_wall_tps": 2.2744821163207143,
+        "peak_rss_mib": 3447.22265625
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "potato",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2049.8203125
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.048908309957156025,
+        "request_wall_tps": 0.03320345002457752,
+        "peak_rss_mib": 1648.65625
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "llama_bf16",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2891.4921875
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "llama_q4",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 12.764097147543389,
+        "request_wall_tps": 8.333722539010493,
+        "peak_rss_mib": 1648.6875
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "hf_bf16",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2159.4921875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "potato",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.3842125369945091,
+        "request_wall_tps": 0.31774506623466914,
+        "peak_rss_mib": 756.1875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "prism",
+        "round": 0,
+        "status": "completed",
+        "decode_tps": 0.027155776320333985,
+        "request_wall_tps": 0.019702506435835685,
+        "peak_rss_mib": 366.27734375
+      },
+      {
+        "cap_mib": 768,
+        "arm": "llama_bf16",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 844.10546875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "llama_q4",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 1048.80859375
+      },
+      {
+        "cap_mib": 768,
+        "arm": "hf_bf16",
+        "round": 0,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 855.38671875
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "hf_bf16",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 3.842376581230017,
+        "request_wall_tps": 2.2549148663914633,
+        "peak_rss_mib": 3445.47265625
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "llama_q4",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 13.141057756591474,
+        "request_wall_tps": 8.569653402006663,
+        "peak_rss_mib": 1648.71875
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "llama_bf16",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 4.783447358759748,
+        "request_wall_tps": 4.299770476188116,
+        "peak_rss_mib": 3067.515625
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "prism",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.96193423677783,
+        "request_wall_tps": 0.5870155855718142,
+        "peak_rss_mib": 5991.671875
+      },
+      {
+        "cap_mib": 8192,
+        "arm": "potato",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.5789205532133894,
+        "request_wall_tps": 0.49664177546030513,
+        "peak_rss_mib": 3517.15234375
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "hf_bf16",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 3.571941390588826,
+        "request_wall_tps": 2.1989734464527353,
+        "peak_rss_mib": 3445.51953125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "llama_q4",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 13.284534808802334,
+        "request_wall_tps": 8.6342636778615,
+        "peak_rss_mib": 1648.7109375
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "llama_bf16",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 4.839474626634533,
+        "request_wall_tps": 4.329219020786245,
+        "peak_rss_mib": 3067.83203125
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "prism",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.3000055438061972,
+        "request_wall_tps": 0.0789738724063515,
+        "peak_rss_mib": 3056.90625
+      },
+      {
+        "cap_mib": 4096,
+        "arm": "potato",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.5797077777454946,
+        "request_wall_tps": 0.5048336600494965,
+        "peak_rss_mib": 3516.83984375
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "hf_bf16",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2111.578125
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "llama_q4",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 13.191633206638691,
+        "request_wall_tps": 8.632545079094692,
+        "peak_rss_mib": 1648.6875
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "llama_bf16",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 3052.2578125
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "prism",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.04684605706881223,
+        "request_wall_tps": 0.03143083973023932,
+        "peak_rss_mib": 1649.08984375
+      },
+      {
+        "cap_mib": 2048,
+        "arm": "potato",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2058.4140625
+      },
+      {
+        "cap_mib": 768,
+        "arm": "hf_bf16",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 778.796875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "llama_q4",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 1044.88671875
+      },
+      {
+        "cap_mib": 768,
+        "arm": "llama_bf16",
+        "round": 1,
+        "status": "stopped",
+        "decode_tps": null,
+        "request_wall_tps": null,
+        "peak_rss_mib": 2160.6328125
+      },
+      {
+        "cap_mib": 768,
+        "arm": "prism",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.02750374398809662,
+        "request_wall_tps": 0.020255570327602987,
+        "peak_rss_mib": 366.25
+      },
+      {
+        "cap_mib": 768,
+        "arm": "potato",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.37988470058384344,
+        "request_wall_tps": 0.3118671179900058,
+        "peak_rss_mib": 755.72265625
+      },
+      {
+        "cap_mib": 768,
+        "arm": "raw",
+        "round": 1,
+        "status": "completed",
+        "decode_tps": 0.2612175985728754,
+        "request_wall_tps": 0.22174979027635877,
+        "peak_rss_mib": 179.921875
+      }
+    ],
+    "pending_competitors": [
+      "Magnitude",
+      "AirLLM",
+      "PowerInfer",
+      "KTransformers",
+      "Strata",
+      "LookAtMyQuant",
+      "GPTQ",
+      "AWQ",
+      "SqueezeLLM",
+      "TurboQuant (KV only)"
+    ]
+  }
+}

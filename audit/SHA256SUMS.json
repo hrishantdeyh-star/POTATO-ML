@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "files": {
+    "README.md": "7a4889a7bc68e7473dccde9da03d46caf239b18c5c60734e2e5da99319b4cf12",
+    "SECURITY.md": "ff2f94df71c131d3ebff48540a454bb852a68fc74d47cd8603a4c9ae4dc47718",
+    "COLLABORATION.md": "0ebc3d600b1385dd129ba356496ac6517b4e15eef94d709b636ebd8ab7ee8efd",
+    "docs/ROADMAP.md": "58d4c92092673f6f6333cc85f41de23daf0621d62814f22b0c629e72ce0261a1",
+    "docs/RESEARCH_HISTORY.md": "cee21200abf5ceefc80346434684200bbd118f3f452c14dcb0235942b1386578",
+    "docs/BENCHMARKS.md": "8d198b9d122ce78629b05340309b9f8c48b78601ffa3ae7c8110477fe71a1556",
+    "audit/verify_manifest.py": "b3ea0d19f6e164bd5ecae316e7f7b2241a89e08e1fbf8c880ac01bda322bdd48",
+    "audit/README.md": "40057a10c89a65b41fcca7fa18dc6a774e1f658b571aa5149e5e86d629166589",
+    "audit/LICENSE": "b1b4a8087f7e307e5687955cfb8dec59f827a580ba3f85cfa694c02e802a92ff",
+    "audit/records/PEX-EA5.json": "a5290d9eb2ed2ede49e4f03ee1313608854fde37f737a342d2c7b1e9673b6c22",
+    "audit/records/POT-EA6.json": "8948e248092e3a8fc37ab2fc6d6d76536529cc84b192fa07ceecf618f396b4b8",
+    "audit/records/POT-EA8.json": "9fddb09ca5d7d35a97c42ceab80d38876e26ea1d96080786609121ca73124539",
+    "audit/records/POT-EA7.json": "3eee03b86eb62171f3780818dd2a34ac8e738cce81466f13597592ea73973d21",
+    "audit/records/POT-EA9.json": "85443b5ecd289a7f5a64a98eed080dbed8a62f45b33acec13affa30c2b38675f",
+    "audit/records/POT-GPU-HIST.json": "d47f716fd0ca7a770dba7e21f0eafaeedefc7535aa5df013144a53a7ee34e434",
+    "audit/records/POT-EA4.json": "cfcf6fee1ae411230db6b04a8fea4c27b229119caf0a45a5489762ef400c7691",
+    "audit/records/POT-EA5.json": "3ce0778000db2ffeb97c7a0c24be531b1772eeb65de48df497db491dcb68e676",
+    "audit/records/POT-SPLIT.json": "25ec381228c990810c321e08fae0fd06d787cf84e32a094a07725236c3ee7a76",
+    "audit/records/PRI-R9-R12D.json": "ae089f4b1bfdc3c14b9cb07888778d82deb15ae3cc31ab3f25855f0c3865859b",
+    "audit/records/PRI-HIST.json": "a6c540cd87d8b64e2e8da6730a65bc444bc8ae150b4c832c6cf5a2416cf3b729"
+  }
+}
